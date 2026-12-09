@@ -9,7 +9,7 @@ const navItems = [
            {
         id: 'led-design-plusA',
         title: '结构设计-plus',
-        subtitle: 'LED显示屏模组安装结构设计工具',
+        subtitle: 'LED显示屏模组安装结构设计工具；by 笙',
         icon: 'fa-solid fa-palette',
         page: 'led-design-plusA.html'
     },
@@ -18,7 +18,7 @@ const navItems = [
         title: '结构设计-lite',
         subtitle: 'LED显示屏安装单元排列及屏体外观，包含3D在线实时更新；by 笙',
         icon: 'fa-solid fa-palette',
-        page: 'led-design-Pro-Lite2'
+        page: 'led-design-Pro-Lite2.html'
     }, 
             {
                 id: 'module-padding',
